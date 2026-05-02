@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.venv/
+venv/
+.env
+*.env
+
+# Node / SDK
+node_modules/
+dist/
+dist-test/
+*.tsbuildinfo
+
+# Data (not public)
+data/
+*.json
+
+# IDE
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Secrets
+*.key
+*.pem
+secrets/
