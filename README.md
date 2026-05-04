@@ -4,7 +4,7 @@
 
 Celias helps healthcare AI companies navigate US regulatory obligations — surfacing what the law requires, autocompleting hospital security questionnaires, generating audit-ready artifacts, and maintaining a tamper-evident record of every compliance decision.
 
-> ⚠️ **V0 Status.** All regulatory content in this codebase is AI-drafted and pending outside counsel review. Nothing here constitutes legal advice. Do not rely on regulatory interpretations before attorney sign-off.
+> **V0 Status.**Nothing here constitutes legal advice. Do not rely on regulatory interpretations before an attorney's sign-off.
 
 ---
 
